@@ -11,14 +11,14 @@ I have a lot of free time. And haven't you ever wanted to make a really cool gam
 ### TODO
 
 #### RELEASE 0.1 - 0.5
-- [x] Lua Module
-- [ ] Sound Module
-- [ ] Graphics Module
-- [x] INI Module (My modification of LIP; originally by Dynodzzo)
-- [x] Window Modification Module
-- [ ] Input Handler
-- [ ] Scene Manager
-- [ ] Macro Module
+- [x] Lua Module - 0.1
+- [ ] Sound Module - 0.1
+- [ ] Graphics Module - 0.3
+- [x] INI Module (My modification of LIP; originally by Dynodzzo) - 0.1
+- [x] Window Modification Module - 0.2
+- [ ] Input Handler - 0.2
+- [ ] Scene Manager - 0.5
+- [ ] Macro Module - 0.4
 
 #### RELEASE 0.5 - 1.0
 - [ ] 3D Module
