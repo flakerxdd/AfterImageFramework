@@ -1,6 +1,27 @@
-# AfterImageFramework
-## Standalone libraries that can be combined into such a cool thing
+## Standalone libraries that can be combined into something really cool!
 
-Wazzup, I'm Flakerxdd
+Wazzup, I'm Flaker!
 
-This framework has been inspired by Cathead Engine 1.0(A Love2D Wrapper by my friend gern05(Maybe You've heard about his game Lusa the Cathead))
+This framework was inspired by Cathead Engine 1.0 (a LÖVE2D wrapper made by my friend gern05, who you might know from his game *Lusa the Cathead*).
+
+## **WHY DID I MAKE THIS?**
+
+I have a lot of free time. And haven't you ever wanted to make a really cool game without having to deal with overly complicated stuff?
+
+### TODO
+
+#### RELEASE 0.1 - 0.5
+- [x] Lua Module
+- [ ] Sound Module
+- [ ] Graphics Module
+- [x] INI Module (My modification of LIP; originally by Dynodzzo)
+- [x] Window Modification Module
+- [ ] Input Handler
+- [ ] Scene Manager
+- [ ] Macro Module
+
+#### RELEASE 0.5 - 1.0
+- [ ] 3D Module
+- [ ] Stereo Sound Module
+- [ ] GFX Shader Module
+- [ ] DSL Module
